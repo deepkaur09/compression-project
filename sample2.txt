@@ -1,0 +1,15 @@
+12384756 92837465 56473829 10293847 91827364 65748392 11122233 44455566
+x^2 + y^2 = z^2, a^2 + b^2 = c^2, e^(iπ) + 1 = 0
+sin(x) + cos(y) = 1, tan(x) = sin(x)/cos(x)
+
+98765432 19283746 56473829 67584930 29384756 84736251 91827364
+log(x) + log(y) = log(xy), d/dx(x^2) = 2x, integral of x dx = x^2/2
+
+82736451 91827364 10293847 56473829 84736251 91827364
+f(x) = ax^2 + bx + c, quadratic formula = (-b ± √(b^2 - 4ac))/2a
+
+29384756 91827364 56473829 84736251 91827364 29384756
+limit x→0 (sin x)/x = 1, matrix multiplication rules apply
+
+91827364 84736251 29384756 10293847 56473829 91827364
+random numbers and equations mixed together reduce repetition significantly
